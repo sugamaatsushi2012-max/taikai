@@ -445,7 +445,7 @@ html[data-theme] .main [style*="border-color:#059669"]:not(#rep-out *),html[data
 
 <script id="embedded-state" type="application/json"></script>
 <script>if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol)){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}</script>
-<script>(function(){function ap(){try{var h=new Date().getHours();document.documentElement.setAttribute('data-theme',h>=18?'navy':h>=12?'orange':h>=6?'blue':'gray')}catch(e){}}ap();setInterval(ap,60000);document.addEventListener('visibilitychange',ap)})();</script>
+<script>(function(){function ap(){try{var h=new Date().getHours();var t=h>=18?'navy':h>=12?'orange':h>=6?'blue':'gray';document.documentElement.setAttribute('data-theme',t);var c={navy:'#14306b',orange:'#e8700a',blue:'#1f6fd1',gray:'#3d4450'}[t],m=document.querySelector('meta[name=theme-color]');if(m)m.setAttribute('content',c)}catch(e){}}ap();setInterval(ap,60000);document.addEventListener('visibilitychange',ap)})();</script>
 <script>
 const LTRS=['A','B','C','D','E','F','G','H','I','J','K','L'];
 const DEF_V=['イーエス中央運動公園サッカー広場','ヒロサワ運動公園','リバーフィールド古河レクリエーション広場','生子運動公園サッカー場','緑のスポーツ広場'];
